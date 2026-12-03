@@ -1,5 +1,7 @@
 # Deep waters (`llamatori-deep-waters`)
 
+> Made for our own play experience. I don't promise to maintain it. Feel free to fork, reuse or rewrite it (license: GPLv3).
+
 Water content for our K2SO co-op run: four Factorio 2.0 mods ported to 2.1 and merged into one mod.
 
 | Folder | Original | Author, license | What it does |

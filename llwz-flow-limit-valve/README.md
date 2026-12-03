@@ -1,5 +1,7 @@
 # Flow Limit Valve (`llwz-flow-limit-valve`)
 
+> Made for our own play experience. I don't promise to maintain it. Feel free to fork, reuse or rewrite it (license: MIT).
+
 A valve that moves at most a set amount of fluid per second, steadily every tick.
 - **Looks:** an orange-tinted pump.
 - **Recipe:** a pump and 2 electronic circuits, unlocked with the pump (Fluid handling).

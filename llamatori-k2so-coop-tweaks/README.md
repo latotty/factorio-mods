@@ -1,5 +1,7 @@
 # K2SO co-op tweaks (`llamatori-k2so-coop-tweaks`)
 
+> Made for our own play experience. I don't promise to maintain it. Feel free to fork, reuse or rewrite it (license: MIT).
+
 Fixes for our Krastorio 2 Spaced Out run (Factorio 2.1, ~115 mods). Goal: no "something from nothing" loops. Loops that only break even (like the LDS shuffle) and designed renewables (farming, asteroids, matter from wood) stay.
 
 Checked against: Krastorio2 2.1.4, Krastorio2-spaced-out 2.0.19, Cerys 4.25.1, skewer_planet_vesta 2.1.32, planet-muluna 2.9.16, maraxsis 1.42.1, Paracelsin 1.13.2, Repair_Turret 2.1.0, Unloading_Bay_Range_Tech 1.0.0, atan-nuclear-science-fork 0.1.6, Age-of-Production-Classic 1.9.8, ribbonia 1.1.0, RenaiTransportation 2.3.5, aai-vehicles-ironclad 0.8.0, ironclad-gunboat-and-mortar-turret-fork 0.0.5, UTLogistics 0.0.29, secretas 1.0.38, xy-k2so-enhancements-nulls-fork 0.8.6, razi-rocket-reusability 1.1.10, with our startup settings.
