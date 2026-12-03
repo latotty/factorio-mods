@@ -1,0 +1,13 @@
+{
+  "name": "llwz-configurable-valves-gui",
+  "version": "1.0.0",
+  "title": "Configurable Valves GUI",
+  "author": "latotty",
+  "homepage": "https://github.com/latotty/factorio-mods",
+  "description": "Adds a panel to the Configurable Valves window: pick overflow, top up or one way, and set the threshold with a slider or a number. It writes the same circuit condition as the valve's hotkeys, so blueprints and copy-paste keep working.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1",
+    "configurable-valves >= 2.0.2"
+  ]
+}

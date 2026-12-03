@@ -1,0 +1,10 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-11-26
+  Features:
+    - Panel beside the Configurable Valves window: mode drop-down (overflow, top up, one way), threshold slider and number field.
+    - Shows "Custom condition" when the circuit condition was edited by hand.
+    - Follows changes made elsewhere while open: the condition editor, the valve hotkeys, copy-paste, other players.
+    - Compact panel: a shorter slider, and the drop-down spans the slider row.
+  Info:
+    - Works on every valve registered in Configurable Valves' mod data, ghosts included.
