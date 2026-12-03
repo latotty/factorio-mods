@@ -1,0 +1,25 @@
+{
+  "name": "llamatori-deep-waters",
+  "version": "1.0.1",
+  "title": "Deep waters",
+  "author": "latotty",
+  "homepage": "https://github.com/latotty/factorio-mods",
+  "factorio_version": "2.1",
+  "description": "Water content for a K2SO co-op run, ported to Factorio 2.1: Depths of Nauvis (Nauvis continents, offshore oil, uranium and mineral sludge), Spoiled Trenches of Fulgora (holmium from sludge instead of scrap), Aquilo Trenches (deep trenches between Aquilo's islands) and Water Spitters Fix (water biters, vanilla-like evolution). Originals by Talandar99 (GPLv3), StephenB (MIT) and NotDesync (MIT).",
+  "dependencies": [
+    "base >= 2.1",
+    "space-age",
+    "quality",
+    "cargo-ships",
+    "cargo-ships-oil-rig",
+    "deepsea_mechanic",
+    "wooden_platform",
+    "? water_spitters",
+    "? elevated-rails",
+    "? Krastorio2",
+    "? Krastorio2-spaced-out",
+    "! depths_of_nauvis",
+    "! spoiled_trenches_of_fulgora",
+    "! AquiloTrenches"
+  ]
+}

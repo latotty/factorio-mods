@@ -1,0 +1,17 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-12-03
+  Info:
+    - Aquilo Trenches' MIT license text with StephenB's copyright (aquilo-trenches/LICENSE-MIT); MIT asks for it in every copy.
+    - Source at https://github.com/latotty/factorio-mods.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-11-26
+  Info:
+    - Ports of Depths of Nauvis 0.11.0 and Spoiled Trenches of Fulgora 0.4.0 (Talandar99, GPLv3) and Aquilo Trenches 1.1.0 (StephenB, MIT) to Factorio 2.1, in one mod.
+    - No dependency on talandar_cargo_ships_tweaks or lighthouse_radar (whose diesel_engine changes oil fuel values, flamethrower damage and Muluna's burner roboport); Depths' deep sea setting replaced by deepsea_mechanic's own, forced on.
+  Features:
+    - Water Spitters Fix 0.0.6 (NotDesync, MIT) ported in: water biters, vanilla-like evolution and spitter range, acid that hits ships, water bug spawner resistances.
+  Bugfixes:
+    - Water spitters' acid now hits walls like every other spitter's under Combat Mechanics Overhaul (our water spitters are made after CMO converts spitter streams, so theirs flew over walls).
+    - Oil rigs on sludge kept running only on their starting crude: the rig generator now burns any fluid with a fuel value, as talandar_cargo_ships_tweaks did.
