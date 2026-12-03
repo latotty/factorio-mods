@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-01
+  Features:
+    - Flow limit valve: a pump that runs on a hidden drive fluid instead of power, moving at most a set amount of fluid per second, steadily every tick. Crafted from a pump and 2 electronic circuits, unlocked with the pump; can be placed over a pump.
+    - Panel beside the valve window: no limit, a fixed limit in fluid per second, or a limit from a circuit signal (followed every 10 ticks).
+    - The status line shows the limit. The tooltip's power section reads "Flow setting" (temperature = percent of top speed) at 1 W.
