@@ -1,0 +1,5 @@
+Unified Train Logistics (UTLogistics)
+Copyright 2026 Marcel1853 (Mod-Portal: Marcel171297)
+https://github.com/Marcel1853/UTLogistics
+
+This product includes software developed as part of Unified Train Logistics.

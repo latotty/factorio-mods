@@ -1,0 +1,43 @@
+-- llamatori-k2so-coop-tweaks: fixes and house rules for our K2SO run. What and why: README.md, changelog.txt.
+--
+-- Each tweak is one file in tweaks/, numbered T01, T02, ...; the README, changelog, log lines and load errors
+-- use the same IDs. Every tweak first checks that its target still looks exactly like it did when the tweak was
+-- written, and stops loading with an error naming the tweak if a mod update changed it (lib/guard.lua).
+-- T21 is runtime-only and lives in control.lua.
+
+require("tweaks.T01-advanced-circuit-recycling")
+require("tweaks.T02-supermagnetic-loop")
+require("tweaks.T03-matter-leaks")
+require("tweaks.T04-vaterite-price")
+require("tweaks.T05-co2-oxygen-loop")
+require("tweaks.T06-hard-drive-time")
+require("tweaks.T07-paracelsin-nitric-acid")
+require("tweaks.T08-built-in-quality")
+require("tweaks.T09-repair-turret-research")
+require("tweaks.T10-no-bot-charging")
+require("tweaks.T11-repair-turret-recipe")
+require("tweaks.T12-one-landing-pad")
+require("tweaks.T13-nuclear-science")
+require("tweaks.T14-water-only-platforms")
+require("tweaks.T15-infinite-offshore-oil")
+require("tweaks.T16-burner-roboport-pressure")
+require("tweaks.T17-rocket-salvage")
+require("tweaks.T18-age-of-production")
+require("tweaks.T19-hotkeys")
+require("tweaks.T20-ruin-generators")
+require("tweaks.T22-sphalerite-from-matter")
+require("tweaks.T23-hidden-duplicates")
+require("tweaks.T24-hypercell-substation")
+require("tweaks.T25-dead-outputs")
+require("tweaks.T26-enemy-k2-explosion")
+require("tweaks.T27-uranium-reprocessing")
+require("tweaks.T28-ribbonia-rules")
+require("tweaks.T29-ribbonia-molten-plastic")
+require("tweaks.T30-ribbonia-lane-splitters")
+require("tweaks.T31-renai-hidden-throwers")
+require("tweaks.T32-glass-recycling")
+require("tweaks.T33-fluid-recycler-leaks")
+require("tweaks.T34-stale-recycling")
+require("tweaks.T35-mortar-turret-military-3")
+require("tweaks.T36-auric-tech-card-prerequisite")
+require("tweaks.T37-renai-tab")

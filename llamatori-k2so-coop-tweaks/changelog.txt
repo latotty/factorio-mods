@@ -1,0 +1,84 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.2.3
+Date: 2026-12-03
+  Info:
+    - License notices for the ported parts, in licenses/: T10 (GeneralTank, MIT), T13 (NOiZE, MIT) and T39's locomotive fuel level, adapted from UTLogistics (Marcel1853, Apache-2.0, with its NOTICE). The mod itself is MIT (LICENSE).
+    - Source at https://github.com/latotty/factorio-mods.
+---------------------------------------------------------------------------------------------------
+Version: 1.2.2
+Date: 2026-12-03
+  Changes:
+    - Removed T38 (quality roboports and ore drills). Mythic Quality (Reborn) now sets the quality drill area itself (its "drill area" startup setting), and its own bonus would have stopped T38's check from loading. Quality roboports no longer get extra charging stations.
+---------------------------------------------------------------------------------------------------
+Version: 1.2.1
+Date: 2026-12-01
+  Features:
+    - T39: map setting "UTL: Refuel to (%)" (default 100 = unchanged): a train at a UTL fuel station leaves once its emptiest locomotive is that full, instead of waiting until every locomotive is full. At least 10 above UTL's "Refuel below", so a train doesn't reach the depot still low and get sent back.
+---------------------------------------------------------------------------------------------------
+Version: 1.2.0
+Date: 2026-12-01
+  Balancing:
+    - T38: every roboport that charges robots gets 1 more charging station and every ore drill 1 more tile of mining radius per quality level (legendary: +5; pumpjacks, oil rigs, the pressure turbine, the data extractor and the quarry drill keep working one deposit), using Factorio's own quality switches.
+---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 2026-12-01
+  Bugfixes:
+    - T36: Secretas' Auric tech card research needs the Steam recycler research. xy-k2so-enhancements-nulls-fork left it without a prerequisite, so it showed as available from the start.
+  Gui:
+    - T37: Renai Transportation's items get their own crafting tab next to Trains, with four rows: throwers, bounce pads and hatches, belt ramps, train ramps and the payload wagon.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-11-26
+  Balancing:
+    - Advanced circuit recycling returns 25% of the recipe (was 50%, made free circuits above +100% productivity).
+    - Vesta supermagnetic no longer allows productivity (looped with the fusion construction robot's electrolyte).
+    - Removed lithium brine, U-238 and quartz to matter (each printed matter).
+    - Matter to vaterite costs 40 matter per 10 vaterite (was 20, printed matter with vaterite processing productivity).
+    - Vesta carbon separation gives 10 oxygen per 10 CO2 (was 20) and Vesta's CO2 to oxygen filter no longer allows productivity (both looped with Muluna's oxygen burners).
+    - Maraxsis hydro plants and K2 quantum computer have +5% built-in quality (was +50%).
+    - Repair turret tech also needs Muluna's interstellar science (house rule: a reward for reaching Muluna).
+    - Repair turret costs 10 aluminium plates, 5 steel beams, 10 advanced circuits and 10 repair packs (was 15 gears, 10 electronic circuits, 5 steel); its recycling matches.
+    - Replaced Maraxsis' cargo landing pad capacity tech with Unloading Bay Range Tech's range tech: one landing pad per planet; the range tech moves to the Maraxsis tech's place (its prerequisites and science packs) and keeps its own cost.
+    - T12 also deletes Rubia's +1 landing pad tech, and stops loading if any technology adds landing pads.
+    - Nuclear science (Nuclear Science 2.1 Fork) is made like the Nauvis packs: 5 blank tech cards + 1 uranium fuel cell -> 5 packs, still a centrifuge recipe only Nauvis can make (was 1 U-235, 20 water barrels, 10 concrete -> 2 packs).
+    - The nuclear science tech unlocks the uranium fuel cell (nuclear power needs nuclear science, so the pack could not be made otherwise).
+    - Ported from Nuclear Science Rebalanced by NOiZE (MIT, https://mods.factorio.com/mod/NuclearScienceRebalanced; not installed, it replaces the pack recipe): the nuclear science tech costs 200 red/green/blue (was: craft one U-235), Kovarex costs 1000 red/green/blue/production/nuclear (was 10,000 of each and 500 nuclear) and also needs rocket fuel, the atom forge also takes 5 U-235.
+    - T14: wooden platforms (wooden_platform) can only be placed on water, not on Fulgora's oil sea, Aquilo's ocean or Gleba's wetlands, so the trenches stay ship-only. Also checks that floating poles stay off Fulgora and Aquilo.
+    - T14: floating poles are blocked on every Fulgora and Aquilo sea tile; cargo-ships-floating-electric-pole missed oil-ocean-shallow-2, oil-ocean-deep-2, brash-ice and Deep waters' aquilo-trench.
+    - T15: offshore oil is infinite: normal 1M (a median well yields about 270%), 40% floor, depletion 10. Land oil stays finite (K2 "Finite oil and mineral water").
+    - T16: Muluna's burner roboport needs pressure 3 or more again (diesel_engine, needed by lighthouse_radar, removes it).
+    - T17: rocket chunk salvage (Rocket Reusability) gives 3-10 incomplete rocket parts again; Fulgora Orbital Defence's hidden 1-part escape-pod silo had cut it to 1.
+    - T18: Age of Production Classic: removed the Arc Furnace, Petrochemical Facility, Atomic Enricher, Advanced Assembling Machine and the quantum assembler, stabilizer and computer (with their techs and petrochemistry/uranium sifting recipes). The Armory also makes every ammo, gun and throwable capsule an assembler can make. Charcoal gets no productivity, including the Lumber Mill's built-in +50% (printed matter). Calcite synthesis takes 10 stone (was 8) and gets no productivity (printed matter even without it). Spoilage is chemical fuel again, so biochambers can't burn it (AoP made it a nutrients fuel). The Biomass Reactor tech also needs the heating tower tech. AoP's biomass is called Compost and its greenhouse Hydroponic greenhouse (K2 has a Biomass and a Greenhouse).
+    - T18: the Core Miner is removed too, with its deep-mineral chain and two productivity techs: placing a second one on a planet crashed Factorio 2.1 (AoP 1.9.8 uses defines.inventory.assembling_machine_modules, renamed in 2.1).
+    - T08: Secretas' speed module 4 gets -3% quality (its -0.3 was on the 2.0 scale, -30% in 2.1).
+    - T23: hidden: lane-balancers' Advanced balancer (dead duplicate of the Turbo balancer, never craftable) and Secretas' efficiency module 4 (Rubia's is earlier and stronger).
+    - T24: Moshine's Hypercell substation is made from 4 Superior substations (was 4 plain substations), after the Superior substation research.
+    - T25: Razi's advanced chemical asteroid crushing makes K2 ammonia (it made vanilla ammonia, hidden by K2SO and used by nothing).
+    - T25: Muluna telescope observations re-read their planet's surface values; Rubia's moved to 324 K after Muluna loaded, so a telescope on Rubia never ran.
+    - T22: matter -> sphalerite (5 matter -> 10 ore) in Null's sphalerite matter research, so Paracelsin zinc stays endless without the Core Miner.
+    - T26: every enemy (units, nests, worms, demolishers and segments, pentapods and legs) resists K2's own explosion damage (kr-explosion: K2 explosive turret rockets, explosive railgun shells, laser artillery, bomb waves) like a normal explosion, as K2SO already does for asteroids.
+    - T27: uranium fuel cell reprocessing gives 2 U-238 (was 6) and takes no productivity; with productivity on fuel cells and reprocessing (e.g. the atom forge) burning fuel cells made more uranium than they cost.
+    - T28 (only with Ribbonia): Ribbonia's bans cover the modded versions: logistic chests go by mode (K2 storage and passive provider strongboxes and warehouses allowed like vanilla's), every recycling machine (AoP salvager) and K2's crusher salvage (inserter -> parts) are banned, advanced circuits are allowed while the plastic-bar electronic component recipes are banned (K2SO's circuits get their plastic through components), and this pack's ore melting, aluminium casting LDS and K2 bio/matter, Paracelsin and Vesta processing unit and LDS recipes are banned there like the vanilla ones.
+    - T29 (only with Ribbonia): the molten plastic techs keep their usual costs (Ribbonia added its science pack and rocket part tech); plasma molten plastic stays behind Ribbonia.
+    - T30 (only with Ribbonia): lane splitters keep their normal recipes (Ribbonia's lane splitter setting is off); pressing 1 splitter into 2 lane splitters is an extra recipe in Ribbonia's Lane balancers tech.
+    - T31 (only with Renai Transportation): thrower recipes made from hidden inserters (K2 superior long, Rubia long bulk and long stack) are hidden.
+    - T32: glass recycling gives 1 sand at 50% (was always 1, half of glass' 2-sand cost), so glass productivity above +100% no longer multiplies glass.
+    - T33 (only with the fluid recycler): plastic bars recover 20 petroleum gas at 2.5% (was 12.5%; with Ribbonia's simple molten plastic and casting productivity it made gas from nothing), and rocket fuel no longer recovers light oil and oxygen (Vesta's rocket fuel costs 1.5 gas, the 7.5 light oil back cracks into 5 gas).
+    - T05: Vesta carbon separation also takes no productivity (it still multiplied the CO2 -> oxygen -> CO2 cycle with Muluna's controlled combustion).
+    - T34: 15 recycling recipes left over from older recipes (silicon, rocket fuel, Muluna diffused plastic, Secretas module 4s, gold railgun turret, K2 advanced chemical plant, ...) are rebuilt as 25% of the item's current recipe; silicon, rocket fuel and diffused plastic looped.
+    - T34 also rebuilds the Ironclad fork's mortar bomb and cluster mortar bomb recycling (17 recipes in all).
+    - T35 (only with the Ironclad fork): the mortar turret tech needs military 3, 250 red/green/blue/military (was 200 red/green right after gun turrets).
+    - T21 (runtime): Abandoned Ruins only spawn on Nauvis, Vulcanus, Gleba, Fulgora and Aquilo. The ruins mod's own "all planets" setting has no effect (a bug in its planet check), so every other planet is registered as no-spawning for the active ruin set on each load.
+    - T20: Red Dwarf ruin generators (Abandoned Ruins - Combined) can't be carried home: hand mining takes 10 s and gives nothing back, and they can't be deconstructed by planner or blueprinted.
+    - T19: Ghost Counter's selection hotkey defaults to Ctrl+Shift+G (was Ctrl+G, which Belt Visualizer's hover toggle also uses).
+    - T19 (only with Renai Transportation): Renai's reverse interact (was Shift+F, Factory Search's key) and throw item in cursor (was Shift+Z, Manual Inventory Sort's auto-sort toggle) are unbound by default.
+    - "No productivity" fixes (T02 supermagnetic, T05 CO2 filter) also block machine built-in productivity: Factorio 2.1 still applies it when a recipe disallows productivity, so they now set maximum_productivity = 0.
+  Bugfixes:
+    - Muluna basic hard drive takes 5 s to craft (typo in Muluna made it 0.5 s).
+    - Paracelsin processing units from nitric acid use K2 nitric acid (the recipe could not be crafted).
+    - Robots no longer charge at repair turrets. Port of "No Bot Charging Repair Turret" by GeneralTank (MIT): https://mods.factorio.com/mod/No_Bot_Charging_Repair_Turret
+  Info:
+    - Every fix checks its target and the startup settings it depends on first, and stops loading with an error if a mod update or setting change broke them.
+    - The nuclear science fix also checks the Nuclear Science fork's startup setting "atan-kovarex-mode" = cheap.
+    - Each tweak is its own file, tweaks/T01-*.lua to T17-*.lua; log lines and load errors start with the tweak's ID (README table).
+    - Loads after llamatori-deep-waters, cargo-ships-oil-rig, cargo-ships-floating-electric-pole, wooden_platform, diesel_engine, razi-rocket-reusability and fulgora-orbital-defence.
