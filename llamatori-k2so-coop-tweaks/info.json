@@ -1,10 +1,10 @@
 {
   "name": "llamatori-k2so-coop-tweaks",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "title": "K2SO co-op tweaks",
   "author": "latotty",
   "homepage": "https://github.com/latotty/factorio-mods",
-  "description": "Fixes and house rules for our Krastorio 2 Spaced Out run: removes something-from-nothing recipe loops (recycling, matter, gases), fixes Maraxsis quality after Factorio 2.1, a Muluna typo and a dead Paracelsin recipe, and makes nuclear science like the Nauvis packs. Stops loading if a mod update changes a fixed target.",
+  "description": "Fixes and house rules for our Krastorio 2 Spaced Out run: removes something-from-nothing recipe loops (recycling, matter, gases), fixes a Muluna typo and a dead Paracelsin recipe, and makes nuclear science like the Nauvis packs. Stops loading if a mod update changes a fixed target.",
   "factorio_version": "2.1",
   "dependencies": [
     "base",

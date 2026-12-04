@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.2.4
+Date: 2026-12-04
+  Bugfixes:
+    - T08 no longer changes Maraxsis' hydro plants or the K2 quantum computer: their +50% built-in quality is what Maraxsis intends (its 2.0 hydro plant had quality 5, +50% on the 2.0 scale; the 2.1 update set 0.5). T08 had cut both to +5%. Reported by Ziktofel on the mod portal.
+    - T08 now only sets Secretas' speed module 4 to -3% quality.
+---------------------------------------------------------------------------------------------------
 Version: 1.2.3
 Date: 2026-12-03
   Info:
